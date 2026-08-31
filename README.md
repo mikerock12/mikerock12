@@ -1,0 +1,52 @@
+# Maicon Nunes
+
+### Desenvolvedor de Software • C#/.NET • TypeScript • React • Python
+
+Desenvolvo aplicações voltadas a problemas reais: automação para Windows, ferramentas de assistência técnica, aplicações web, integrações com APIs e jogos com recursos de rede.
+
+Minha experiência prática com tecnologia começou em manutenção e suporte de computadores. Hoje aplico esse conhecimento de campo no desenvolvimento de software, criando soluções que precisam funcionar fora do ambiente de estudo.
+
+## Projetos em destaque
+
+### [Text to Spotify Playlist](https://github.com/mikerock12/PlaylistSpotify)
+**React · TypeScript · Spotify Web API · OAuth 2.0 PKCE**
+
+Transforma listas e setlists em texto em playlists reais no Spotify. Possui parser próprio, detecção de artista, busca em cascata, ranking de correspondências, tratamento de ambiguidades e autenticação PKCE.
+
+### [Otimizador Low Hardware](https://github.com/mikerock12/otimizador-low-hardware)
+**C# · .NET Framework · WinForms · WMI · Win32/PInvoke**
+
+Ferramenta para diagnóstico e otimização de computadores Windows de baixo desempenho. Detecta hardware, escolhe perfis de otimização e registra o estado anterior para permitir reversão.
+
+### [Rua de Aço](https://github.com/mikerock12/RuaDeAco)
+**TypeScript · Phaser · Cloudflare Workers · Durable Objects · WebSocket**
+
+Jogo de luta 2D com multiplayer online. A simulação de combate é determinística e o modo online usa lockstep, salas privadas e verificação periódica de divergência de estado.
+
+### [AutoInstall — Smells Like Tech](https://github.com/mikerock12/autoinstall-smells-like-tech)
+**C# · Windows Update API · winget · Microsoft Store**
+
+Automatiza o pós-formatação do Windows: atualizações, drivers, instalação de programas, reinicializações e retomada automática do processo.
+
+### [SLT — Gestão de Gastos](https://github.com/mikerock12/slt-gestao-de-gastos)
+**Python · tkinter · Three.js · GSAP · PyInstaller**
+
+Transforma dados exportados do Nota Fiscal Gaúcha em um relatório navegável de consumo, com classificação de produtos, consolidação de dados e visualizações 3D.
+
+### [Mike & Denyse: Nightfall](https://github.com/mikerock12/MikeAndDenyse-Nightfall)
+**Unity · C# · Netcode for GameObjects · Android**
+
+Platformer 2D cooperativo para Android com multiplayer local via Wi‑Fi, descoberta de sala por UDP e simulação host-authoritative.
+
+## Tecnologias
+
+`C#` `/.NET` `WinForms` `TypeScript` `JavaScript` `React` `Python` `Git` `GitHub` `SQLite` `REST APIs` `OAuth 2.0` `WebSocket` `Unity` `Phaser`
+
+## Contato
+
+- GitHub: [@mikerock12](https://github.com/mikerock12)
+- Site: [smellsliketech.com.br](https://www.smellsliketech.com.br)
+
+---
+
+**Maicon Nunes**
