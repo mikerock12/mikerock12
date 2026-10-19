@@ -8,6 +8,13 @@ Minha experiência prática com tecnologia começou em manutenção e suporte de
 
 ## Projetos em destaque
 
+### [Tonal Hub — Tonalify & IndieTonal](https://github.com/mikerock12/tonal-hub)
+**C++20 · Qt/QML · Java/JNI · Rust/librespot · SQLite · Windows/Android**
+
+Hub musical com Spotify no Tonalify e fontes independentes no IndieTonal. Inclui playlists a partir de texto, favoritos, fila com Descoberta 2+1, letras com tradução pt-BR, estatísticas locais e efeitos de áudio. Derivado do Tonal de [Matheus Nunes (natheus)](https://github.com/natheus/tonal-player), com créditos e licença MIT preservados.
+
+No benchmark histórico da versão 0.8, usou **77,33% menos RAM no Windows** durante a reprodução da mesma faixa; esse número se limita ao cenário medido. A comparação Android disponível é sem login, sem conclusão de vantagem em streaming. [Guia visual](https://github.com/mikerock12/tonal-hub/blob/main/docs/GUIA_VISUAL.md) · [Benchmarks e metodologia](https://github.com/mikerock12/tonal-hub/blob/main/docs/BENCHMARKS.md).
+
 ### [Text to Spotify Playlist](https://github.com/mikerock12/PlaylistSpotify)
 **React · TypeScript · Spotify Web API · OAuth 2.0 PKCE**
 
