@@ -8,6 +8,13 @@ Minha experiência prática com tecnologia começou em manutenção e suporte de
 
 ## Projetos em destaque
 
+### [SLT Audio Hub](https://github.com/mikerock12/slt-audio-hub)
+**Kotlin · Jetpack Compose · Media3 · Room · Rust/JNI · DSP · Android 12+**
+
+Central de som multicaixas para Android com prioridade de bancada no POCO X7 Pro (HyperOS). Prioriza o compartilhamento simultâneo nativo (`OEM_SHARED`) em duas ou mais caixas Bluetooth, inclui player local SAF/Media3, calibração acústica guiada de 12 sinais por caixa (**SLT Sync** com correlação FFT e rejeição robusta MAD em Rust), atribuição de canais (**SLT Channel Studio**), automação espacial contínua (**SLT Motion Surround**) e receptor opcional autenticado na LAN (**SLT Receiver**).
+
+Separa capacidade declarada pela API de capacidade comprovada por ensaio físico, sem exigir root nem prometer controle individual onde o transporte espelha um fluxo único. [Manual pt-BR](https://github.com/mikerock12/slt-audio-hub/blob/main/docs/MANUAL_PT_BR.md) · [Relatório de compatibilidade](https://github.com/mikerock12/slt-audio-hub/blob/main/docs/COMPATIBILITY_REPORT.md) · [Roteiro de bancada](https://github.com/mikerock12/slt-audio-hub/blob/main/docs/qa/BENCH_RUNBOOK_POCO_X7_PRO.md).
+
 ### [Tonal Hub — Tonalify & IndieTonal](https://github.com/mikerock12/tonal-hub)
 **C++20 · Qt/QML · Java/JNI · Rust/librespot · SQLite · Windows/Android**
 
@@ -47,7 +54,7 @@ Platformer 2D cooperativo para Android com multiplayer local via Wi‑Fi, descob
 
 ## Tecnologias
 
-`C#` `/.NET` `WinForms` `TypeScript` `JavaScript` `React` `Python` `Git` `GitHub` `SQLite` `REST APIs` `OAuth 2.0` `WebSocket` `Unity` `Phaser`
+`C#` `/.NET` `WinForms` `Kotlin` `Jetpack Compose` `Rust` `Android` `TypeScript` `JavaScript` `React` `Python` `Git` `GitHub` `SQLite` `REST APIs` `OAuth 2.0` `WebSocket` `Unity` `Phaser`
 
 ## Contato
 
