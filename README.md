@@ -8,6 +8,11 @@ Minha experiência prática com tecnologia começou em manutenção e suporte de
 
 ## Projetos em destaque
 
+### [SLT Desktop Control Remote](https://github.com/mikerock12/slt-desktop-control-remote)
+**C# · .NET 10 · WPF · Kotlin · Jetpack Compose · CameraX · ECDH P-256 · AES-256-GCM · Windows/Android**
+
+Controle o seu PC Windows em tempo real pelo celular Android **na mesma rede local (LAN)**, sem nuvem. O executável Windows gera um QR Code (sem embutir a senha) e exige uma senha forte de 12 caracteres (maiúsculas, minúsculas, números e especiais). O app Android lê o QR Code, autentica com PBKDF2-HMAC-SHA256 + ECDH P-256 + AES-256-GCM anti-replay e oferece tela ao vivo com zoom pinça até 5x, modo tela cheia, mouse touch direto/trackpad e teclado virtual que abre automaticamente ao clicar em campos de digitação no PC. [Página oficial no portal SLT](https://softwares.smellsliketech.com.br/apps/desktop-control-remote/) · [Releases (.exe e .apk)](https://github.com/mikerock12/slt-desktop-control-remote/releases).
+
 ### [SLT Audio Hub](https://github.com/mikerock12/slt-audio-hub)
 **Kotlin · Jetpack Compose · Media3 · Room · Rust/JNI · DSP · Android 12+**
 
